@@ -1,0 +1,5 @@
+node_modules/
+Audios gerados/
+Audios gerados.zip
+.env
+.DS_Store
